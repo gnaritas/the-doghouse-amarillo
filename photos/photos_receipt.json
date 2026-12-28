@@ -12,34 +12,38 @@
   {
    "file": "photo-5.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjilhCBOxqy3eDBR_4zwCyI4TQvUxuwSYu1whB6TrR0LZ8YzBdQrXX_U4PEhRU22V-_9CbtPHLqO1eHYxjei2eOK5UEJdiFLvI8yKA9vd7wHyvWY-eMLjGYbsp9dvkslD9JKVZQakN09H9-=w900-h675-p-k-no",
-   "bytes": 229584,
+   "bytes": 133371,
    "w": 900,
    "h": 675,
-   "sha256": "696694a8576bf861"
+   "sha256": "c272e7e2e398c385",
+   "alt": "The Doghouse food truck at an Amarillo event, black wrap reading THE DOGHOUSE with the menu panels"
   },
   {
    "file": "photo-1.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcPCG6s5gFcm9Jl5LwxP2Z-YlYns_maFpcCfofP2XuqZ3NN6xlATFYs5rJD2-70sIbBrEa80ZBokoxnF2OeH0WfVLE6XVPyKWBjXbdUZxBUGfgITPxgwrU_Kp1ExGijoKU6aFNhzVaUz8b=w900-h675-p-k-no",
-   "bytes": 160575,
+   "bytes": 97361,
    "w": 900,
    "h": 675,
-   "sha256": "17abb2b963565ad5"
+   "sha256": "fe57af0d18299a04",
+   "alt": "Basket of loaded fries with cheese, bacon and jalapenos on checkered paper, Doghouse logo in the corner"
   },
   {
    "file": "photo-2.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgALDvaqNFZ11CQ9A5P7mLUf2mxGnom2ZKZS-UahgmBnrIyiSY3qS_ilEqR44NK1PFx5JBfoQigwlPOCuFeGJKcpGAtENTumiksPA9Kx_nS2R_D_dIcVoJTDnMI8zsGZBRHMWVYb4CD3jTP=w900-h675-p-k-no",
-   "bytes": 142163,
+   "bytes": 86818,
    "w": 900,
    "h": 675,
-   "sha256": "4e81377c5d8aa15e"
+   "sha256": "50ccabbdb079ca9b",
+   "alt": "The Doghouse menu board: THE DOGHOUSE \u2014 SIGNATURE DOGS, with the shop logo and social handles"
   },
   {
    "file": "photo-10.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6ds3xhL-TCrCdwBN9-xUh7uoLz3sU44f1yeqI3zXL4rIEuOjBVpn4PjG_TB_YYmtuSOUkh2qG48QYLLFXXZUs02QGCb5vTRgNIHwC4hBZaCFIhXy0t8y5NkIjCcrcpKM4rLApPUHvNEer=w900-h675-p-k-no",
-   "bytes": 121488,
+   "bytes": 71893,
    "w": 900,
    "h": 675,
-   "sha256": "32f09228c95c1476"
+   "sha256": "a4c296bf542eb6bf",
+   "alt": "Close-up of a loaded Doghouse dog with lettuce, sauce and a lime wheel on checkered paper"
   }
  ],
  "photos_available_on_listing": 10,

@@ -14,6 +14,12 @@ Card: t_b5c0761e (websites board). Build date 2026-12-27. Only these facts + the
 - **Wings** on the menu; **beer** hoped for — thebullamarillo.com ("They hope to serve beer. You can't have beer without wings, so look for wings on the menu.").
 - Prices staying the same as the truck era — owner quote "Our prices are staying THE SAME!!!" (thebullamarillo.com). Site states the absence of published prices.
 - Sit-down dining + watch games on TV — both press pieces.
+- **Signature Dogs** — the shop's OWN menu board (GBP listing photo-2, vision-checked 2026-12-27) titles the lineup "THE DOGHOUSE — SIGNATURE DOGS" with the shop logo + social handles; listing photos 3/10 show loaded dogs. Shop-published material, cited as such on /menu.
+
+## Gallery selection (vision-checked x10, contact sheet 2026-12-27)
+- Inject 4: photo-5 (black truck exterior, "THE DOGHOUSE" wrap — identity shot), photo-1 (loaded fries, Doghouse script logo), photo-2 (menu board "SIGNATURE DOGS"), photo-10 (loaded-dog close-up).
+- EXCLUDED 4/8/9: "BROKEN SPOKE LOUNGE" venue signage dominates the frame (the truck sits below/inside it; the truck itself reads THE DOGHOUSE — same-truck-at-a-venue class, not a rebrand; detail_name + address attribution gate passed clean).
+- Excluded 3/6/7: no signage (dogs-on-counter, griddle, customers) — kept in photos/ dir, not injected.
 
 ## Owner quote (verbatim, for /story)
 - "We've worked our butts off to get this place ready, and we seriously CANNOT THANK AMARILLO ENOUGH for all the love and support you've shown us over the years." — Juan Castañeda, per thebullamarillo.com.

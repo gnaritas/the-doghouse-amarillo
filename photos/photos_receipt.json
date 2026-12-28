@@ -1,0 +1,47 @@
+{
+ "slug": "the-doghouse-amarillo",
+ "biz": "The Doghouse",
+ "detail_name": "The DogHouse Food Truck",
+ "matched_name": "The DogHouse Food Truck",
+ "matched_addr": "213 SW 7th Ave, Amarillo, TX 79101",
+ "fid": "0x87014f7dc6868b99:0x579afa387b270f58",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-27T19:42:45-0800",
+ "count": 4,
+ "photos": [
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjilhCBOxqy3eDBR_4zwCyI4TQvUxuwSYu1whB6TrR0LZ8YzBdQrXX_U4PEhRU22V-_9CbtPHLqO1eHYxjei2eOK5UEJdiFLvI8yKA9vd7wHyvWY-eMLjGYbsp9dvkslD9JKVZQakN09H9-=w900-h675-p-k-no",
+   "bytes": 229584,
+   "w": 900,
+   "h": 675,
+   "sha256": "696694a8576bf861"
+  },
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcPCG6s5gFcm9Jl5LwxP2Z-YlYns_maFpcCfofP2XuqZ3NN6xlATFYs5rJD2-70sIbBrEa80ZBokoxnF2OeH0WfVLE6XVPyKWBjXbdUZxBUGfgITPxgwrU_Kp1ExGijoKU6aFNhzVaUz8b=w900-h675-p-k-no",
+   "bytes": 160575,
+   "w": 900,
+   "h": 675,
+   "sha256": "17abb2b963565ad5"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgALDvaqNFZ11CQ9A5P7mLUf2mxGnom2ZKZS-UahgmBnrIyiSY3qS_ilEqR44NK1PFx5JBfoQigwlPOCuFeGJKcpGAtENTumiksPA9Kx_nS2R_D_dIcVoJTDnMI8zsGZBRHMWVYb4CD3jTP=w900-h675-p-k-no",
+   "bytes": 142163,
+   "w": 900,
+   "h": 675,
+   "sha256": "4e81377c5d8aa15e"
+  },
+  {
+   "file": "photo-10.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6ds3xhL-TCrCdwBN9-xUh7uoLz3sU44f1yeqI3zXL4rIEuOjBVpn4PjG_TB_YYmtuSOUkh2qG48QYLLFXXZUs02QGCb5vTRgNIHwC4hBZaCFIhXy0t8y5NkIjCcrcpKM4rLApPUHvNEer=w900-h675-p-k-no",
+   "bytes": 121488,
+   "w": 900,
+   "h": 675,
+   "sha256": "32f09228c95c1476"
+  }
+ ],
+ "photos_available_on_listing": 10,
+ "selection_note": "vision-checked x10 2026-12-27; excluded 4/8/9 (Broken Spoke Lounge venue signage dominates), 3/6/7 (no signage); files for all 10 remain in photos/"
+}

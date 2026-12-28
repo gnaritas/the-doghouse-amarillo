@@ -40,6 +40,9 @@ a:hover{color:var(--mustard-d)}
 .heroline{margin-top:20px;display:flex;gap:14px;flex-wrap:wrap}
 .heroline a{color:var(--mustard);font-weight:700;text-decoration:none;border-bottom:2px solid rgba(224,164,55,.4)}
 .heroline a:hover{border-bottom-color:var(--mustard)}
+/* bigcta buttons wrapped in .heroline must keep the dark-on-mustard fill, not the link color
+   (.heroline a is 0,1,1 and beats .bigcta 0,1,0 -> mustard-on-mustard invisible; casa-prime class) */
+.heroline a.bigcta{color:var(--ink);border-bottom:none}
 
 /* truck stripes divider */
 .stripes{height:18px;background:repeating-linear-gradient(-45deg,var(--mustard) 0 22px,var(--ink) 22px 44px,var(--rust) 44px 66px,var(--ink) 66px 88px)}

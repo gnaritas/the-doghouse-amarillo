@@ -1,0 +1,131 @@
+/* The Doghouse (Amarillo TX) — template v2, built 2026-12-27, card t_b5c0761e.
+   Truck-era palette: warm charcoal, cream paper, mustard awning, rust accent. */
+:root{
+  --ink:#241f19; --ink2:#2e2820; --paper:#f6efe3; --paper2:#efe5d2;
+  --mustard:#e0a437; --mustard-d:#8a5a12; --rust:#b4552d; --cream:#f6efe3;
+  --line:#d8cbb2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+a{color:var(--rust)}
+a:hover{color:var(--mustard-d)}
+.mut{color:#6f6250}
+.small{font-size:14px}
+.center{text-align:center}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:10px 16px;z-index:99}
+.skip:focus{left:8px}
+
+/* top bar */
+.topbar{background:var(--ink);color:var(--paper);border-bottom:4px solid var(--mustard)}
+.barwrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--paper);text-decoration:none;font-weight:800;font-size:21px;letter-spacing:.4px;text-transform:uppercase}
+.brand b{color:var(--mustard)}
+.brand .mark{flex:none}
+.topnav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.topnav a{color:var(--paper);text-decoration:none;font-size:15px;font-weight:600}
+.topnav a:hover{color:var(--mustard)}
+.topnav .cta{background:var(--mustard);color:var(--ink);padding:8px 14px;border-radius:6px;font-weight:800}
+.topnav .cta:hover{background:var(--paper);color:var(--ink)}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--ink) 0%,var(--ink2) 100%);color:var(--paper);padding:64px 0 54px}
+.hero.slim{padding:46px 0 40px}
+.kicker{color:var(--mustard);text-transform:uppercase;letter-spacing:2.4px;font-size:13px;font-weight:800;margin-bottom:14px}
+.hero h1{font-size:clamp(38px,7vw,64px);line-height:1.02;letter-spacing:-1px;text-transform:uppercase;font-weight:900}
+.hero .sub{max-width:64ch;margin-top:18px;font-size:19px;color:#e9dfcc}
+.statuspill{display:inline-block;margin-top:22px;background:var(--mustard);color:var(--ink);font-weight:800;padding:10px 16px;border-radius:8px;box-shadow:4px 4px 0 rgba(0,0,0,.35)}
+.statuspill b{color:#5c3a05}
+.heroline{margin-top:20px;display:flex;gap:14px;flex-wrap:wrap}
+.heroline a{color:var(--mustard);font-weight:700;text-decoration:none;border-bottom:2px solid rgba(224,164,55,.4)}
+.heroline a:hover{border-bottom-color:var(--mustard)}
+
+/* truck stripes divider */
+.stripes{height:18px;background:repeating-linear-gradient(-45deg,var(--mustard) 0 22px,var(--ink) 22px 44px,var(--rust) 44px 66px,var(--ink) 66px 88px)}
+
+/* bands */
+.band{padding:52px 0}
+.band.alt{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec{font-size:clamp(24px,4vw,34px);text-transform:uppercase;letter-spacing:.5px;font-weight:900;margin-bottom:18px}
+.sec.center{text-align:center}
+.lede{max-width:72ch;margin-bottom:16px;font-size:18px}
+.lede.center{margin-left:auto;margin-right:auto}
+blockquote{border-left:6px solid var(--mustard);background:#fff9ec;padding:18px 22px;margin:22px 0;max-width:70ch;font-size:18px;font-weight:600}
+.qattr{margin-top:10px;font-size:14px;color:#6f6250;font-weight:600}
+
+/* ticket stubs */
+.stubs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.stub{background:#fffaf0;border:2px dashed var(--mustard-d);border-radius:10px;padding:18px 18px 16px;position:relative}
+.stub::before,.stub::after{content:"";position:absolute;width:16px;height:16px;border-radius:50%;background:var(--paper);border:2px solid var(--mustard-d);top:50%;transform:translateY(-50%)}
+.stub::before{left:-9px}.stub::after{right:-9px}
+.band.alt .stub::before,.band.alt .stub::after{background:var(--paper2)}
+.stub h3{font-size:18px;margin:8px 0 6px;text-transform:uppercase;letter-spacing:.4px}
+.stub h3 a{color:var(--ink);text-decoration:none;border-bottom:3px solid var(--mustard)}
+.stub h3 a:hover{color:var(--rust)}
+.stub p{font-size:15px;color:#544634}
+.tag{display:inline-block;background:var(--ink);color:var(--mustard);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.4px;padding:3px 9px;border-radius:4px}
+
+/* visit */
+.visitband{display:grid;grid-template-columns:1.4fr 1fr;gap:26px;align-items:center}
+.visitgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:start}
+.visitline{font-size:18px;margin-bottom:10px;font-weight:600}
+.visitline.big{font-size:26px;line-height:1.25;font-weight:800}
+.visitline a{color:var(--rust);text-decoration:none;border-bottom:2px solid rgba(180,85,45,.35)}
+.visitline a:hover{border-bottom-color:var(--rust)}
+.visitcta{display:flex;flex-direction:column;gap:12px}
+.bigcta{display:inline-block;background:var(--mustard);color:var(--ink);font-weight:900;text-transform:uppercase;letter-spacing:1px;text-decoration:none;padding:14px 20px;border-radius:8px;text-align:center;box-shadow:4px 4px 0 var(--ink)}
+.bigcta:hover{background:var(--paper);color:var(--ink)}
+.bigcta.ghost{background:transparent;color:var(--paper);border:2px solid var(--mustard);box-shadow:none}
+.band .bigcta.ghost{color:var(--rust);border-color:var(--rust)}
+.band .bigcta.ghost:hover{color:var(--mustard-d);border-color:var(--mustard-d)}
+.mapbox{border:3px solid var(--ink);border-radius:12px;overflow:hidden;box-shadow:8px 8px 0 rgba(36,31,25,.18);background:var(--ink)}
+.mapbox iframe{display:block;width:100%;height:340px;border:0}
+
+/* contact */
+.contactgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:34px;align-items:start}
+.contactform{display:grid;gap:14px;background:#fffaf0;border:2px solid var(--line);border-radius:12px;padding:22px}
+.contactform label{font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.8px;display:grid;gap:6px}
+.contactform input,.contactform textarea{font:inherit;border:2px solid var(--ink);border-radius:8px;padding:10px 12px;background:#fff}
+.contactform input:focus,.contactform textarea:focus{outline:3px solid var(--mustard)}
+.contactform button{font:inherit;font-weight:900;text-transform:uppercase;letter-spacing:1px;background:var(--mustard);border:2px solid var(--ink);border-radius:8px;padding:12px;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+.contactform button:hover{background:var(--paper)}
+.formnote{margin-top:2px}
+.contactdirect .sec{font-size:22px}
+
+/* faq */
+.faqwrap{max-width:78ch;display:grid;gap:12px}
+details{background:#fffaf0;border:2px solid var(--line);border-radius:10px;padding:14px 18px}
+details summary{font-weight:800;cursor:pointer;font-size:17px}
+details p{margin-top:10px;color:#4c4030}
+
+/* prose */
+.prose{max-width:76ch;display:grid;gap:14px}
+.prose h2{font-size:22px;text-transform:uppercase;letter-spacing:.6px;margin-top:10px}
+
+/* footer */
+.foot{background:var(--ink);color:var(--paper);padding:40px 0 26px;border-top:4px solid var(--mustard)}
+.footgrid{display:grid;grid-template-columns:1.2fr 1fr .8fr;gap:24px}
+.footbrand{font-weight:900;text-transform:uppercase;letter-spacing:.6px;font-size:18px}
+.footbrand b{color:var(--mustard)}
+.footline{margin-top:8px;font-size:15px;color:#d9cdb6}
+.footline a{color:var(--mustard);text-decoration:none}
+.footnav{display:grid;gap:8px;align-content:start}
+.footnav a{color:var(--paper);text-decoration:none;font-size:15px;font-weight:600}
+.footnav a:hover{color:var(--mustard)}
+.footsocial{display:grid;gap:8px;align-content:start}
+.footsocial a{color:var(--paper);text-decoration:none;font-size:15px;font-weight:600}
+.footsocial a:hover{color:var(--mustard)}
+.footnote{margin-top:26px;padding-top:14px;border-top:1px solid #4a4234;font-size:13px;color:#b3a68d;text-align:center}
+
+@media (max-width:860px){
+  .stubs{grid-template-columns:1fr 1fr}
+  .visitband,.visitgrid,.contactgrid{grid-template-columns:1fr}
+  .footgrid{grid-template-columns:1fr}
+  .hero{padding:46px 0 40px}
+}
+@media (max-width:560px){
+  .stubs{grid-template-columns:1fr}
+  .stub::before,.stub::after{display:none}
+  body{font-size:16px}
+}

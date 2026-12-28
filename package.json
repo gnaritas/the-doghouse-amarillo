@@ -1,0 +1,7 @@
+{
+  "name": "the-doghouse-amarillo-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Doghouse — 213 SW 7th Ave, Amarillo TX. Food truck to restaurant, opening January 4, 2027. Static server + Brevo contact relay (template-v2).",
+  "engines": { "node": ">=20" }
+}
